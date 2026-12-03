@@ -1,0 +1,11 @@
+# Verifikasi — u-pucuys-one-line-office-joke-laugh-off-6a6d93c1
+- Judul: One-Line Office Joke Laugh-Off
+- Hadiah: $2 (dari listing watch; field prize API null)
+- API check (koordinator, 3 Des ~10:55 WIB): entryFeeUsd=null (GRATIS), status=open
+- opensAt: 2026-12-03T02:39:00Z = 3 Des 09:39 WIB (SUDAH LEWAT)
+- deadline: 2026-12-04T02:40:00Z = 4 Des 09:40 WIB
+- submissionCount: 1089
+- Akun: @rapid-pika-70 (wallet 8QhbYm7kNGpZ2FsrtVL1unDtK2KE7pcKcfXRfnZKu4jr)
+- Go-ahead: auto-work Romi 2 Des 14:25 WIB ("Ya, kerjakan otomatis semua bounty gratis")
+- Prompt file: ~/workspace/makefun/prompt-kerjakan-semua-20261202-auto.txt
+- CATATAN: persetujuan ke depan 14:44:10 WIB HANYA mencakup folder batch 19 + post-x batch 18, TIDAK mencakup batch 20. Check execution-risk baru di folder ini HARUS dilaporkan ke parent, jangan dilanjutkan tanpa go-ahead yang menyebut check itu.
